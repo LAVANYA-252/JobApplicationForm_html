@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Job Application Form</h1>
+    <fieldset>
+      <legend>Personal Details</legend>
+
+      <table>
+        <tr>
+          <td><label for="">FirstName</label></td>
+          <td><input type="text" name="fn" id="" required /></td>
+        </tr>
+        <tr>
+          <td><label for="">LastName</label></td>
+          <td><input type="text" name="LN" id="" required /></td>
+        </tr>
+        <tr>
+          <td><label for="">DOB</label></td>
+          <td><input type="date" name="" id="" /><br /></td>
+        </tr>
+        <tr>
+          <td><label for="">gender</label></td>
+          <td>
+            <input type="radio" name="gender" id="" value="M" />Male
+            <input type="radio" name="gender" id="" value="F" />Female
+            <input type="radio" name="gender" id="" value="O" />others <br />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="">Profile Picture</label></td>
+          <td><input type="file" name="" id="" /></td>
+        </tr>
+      </table>
+    </fieldset>
+
+    <fieldset>
+      <legend>Contact Information</legend>
+      <table>
+        <tr>
+          <td><label for="email">Email</label></td>
+          <td><input type="email" name="email" id="email" required /></td>
+        </tr>
+
+        <tr>
+          <td><label for="phone">Phone Number</label></td>
+          <td>
+            <input
+              type="tel"
+              name="phone"
+              id="phone"
+              placeholder="10-digit number "
+              required
+            />
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="address">Address</label></td>
+          <td><textarea name="address" id="address"></textarea></td>
+        </tr>
+
+        <tr>
+          <td><label for="country">Country</label></td>
+          <td>
+            <select name="country" id="country">
+              <option value="Ind">India</option>
+              <option value="Ger">Germany</option>
+              <option value="US">USA</option>
+            </select>
+          </td>
+        </tr>
+      </table>
+    </fieldset>
+
+    <fieldset>
+      <legend>Education Background</legend>
+      <table>
+        <tr>
+          <td><label for="">Highest Qualification</label></td>
+          <td>
+            <select name="" id="">
+              <option value="Graduate">Graduate</option>
+              <option value="ug">UnderGraduate</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="">Specilization</label></td>
+          <td><input type="text" name="" id="" /></td>
+        </tr>
+        <tr>
+          <td><label for="">Year of Qualification</label></td>
+          <td><input type="number" name="" id="" min="1999" max="2026" /></td>
+        </tr>
+      </table>
+    </fieldset>
+
+    <fieldset>
+      <legend>Job Preferences</legend>
+      <table>
+        <tr>
+          <td><label for="">prefered role</label></td>
+          <td><input type="text" name="" id="" /></td>
+        </tr>
+        <tr>
+          <td><label for="">Expected Output</label></td>
+          <td><input type="number" name="" id="" /></td>
+        </tr>
+        <tr>
+          <td><label for="">prefered locations</label></td>
+          <td>
+            <input type="checkbox" name="Loc" />Banglore
+            <input type="checkbox" name="Loc" id="" />Delhi
+            <input type="checkbox" name="Loc" id="" />Remote
+          </td>
+        </tr>
+        <tr>
+          <td><label for="">Willing to Relocate</label></td>
+          <td><input type="checkbox" name="" id="" /></td>
+        </tr>
+      </table>
+    </fieldset>
+
+    <fieldset>
+      <legend>Create Account</legend>
+      <table>
+        <tr>
+          <td><label for="">password *</label></td>
+          <td><input type="password" name="" id="" required /></td>
+        </tr>
+        <tr>
+          <td><label for="">confirm Password *</label></td>
+          <td><input type="password" name="" id="" /></td>
+        </tr>
+      </table>
+    </fieldset>
+    <fieldset>
+      <legend>Resume</legend>
+      <label for="">Upload Resume(pdf only)*</label>
+      <input type="file" name="" id="" accept=".pdf" />
+    </fieldset>
+    <fieldset>
+      <legend>Agreement</legend>
+      <input type="checkbox" name="" id="" /> I agree to the terms and condions
+      <br />
+      <button>Submit Application</button>
+      <button>Reset Form</button>
+    </fieldset>
+  </body>
+</html>
